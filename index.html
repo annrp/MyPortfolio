@@ -26,6 +26,9 @@
                         <a class="nav-link" href="#about">About</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#projects">Projects</a>
                     </li>
                     <li class="nav-item">
@@ -76,43 +79,111 @@
                         <li class="list-group-item">📍 Based in Toronto, Canada</li>
                         <li class="list-group-item">🎓 System Analysis</li>
                         <li class="list-group-item">💼 Software Developer</li>
-                        <li class="list-group-item">⚙️ C# · JavaScript · Vue.js · SQL</li>
+                        <li class="list-group-item">🌟 Always Learning</li>
+                        <li class="list-group-item">🚀 Building APIs & UIs</li>
+                        <li class="list-group-item">☕ Powered by Coffee/Tea and Music</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
+    <section id="skills" class="py-5 text-center bg-white">
+        <div class="container">
+            <h2 class="mb-4">My Skills</h2>
 
-    <section id="projects" class="py-5">
-        <div class = "container">
-            <h2 class="mb-4">Projects</h2>
-            <div class="project-card card mb-4 shadow-sm">
-                <div class="card-body">
-                    <h5 class="card-title"> Task Manager REST API</h5>
+            <div class="row pt-3">
 
-                    <div class="mb-2">
-                        <span class="badge bg-secondary">Python</span>
-                        <span class="badge bg-secondary">FastAPI</span>
-                        <span class="badge bg-secondary">REST</span>
+                <!-- Column 1: Frontend -->
+                <div class="col-md-4 mb-4">
+                    <h4>Frontend</h4>
+                    <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                        <span
+                            class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle fs-6 px-3 py-2 rounded-pill">HTML
+                            / CSS</span>
+                        <span
+                            class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle fs-6 px-3 py-2 rounded-pill">JavaScript</span>
+                        <span
+                            class="badge bg-success-subtle text-success-emphasis border border-success-subtle fs-6 px-3 py-2 rounded-pill">Vue.js</span>
+                        <span
+                            class="badge bg-secondary-subtle text-secondary-emphasis border border-secondary-subtle fs-6 px-3 py-2 rounded-pill">Bootstrap</span>
                     </div>
-                    <p class="card-text">
-                        Designed and implemented a RESTful backend service for managing tasks,
-                        focusing on clean API design and proper HTTP status handling.
-                    </p>
-                    <ul>
-                        <li>Implemented CRUD operations</li>
-                        <li>Validated request bodies using Pydantic models</li>
-                        <li>Returned appropriate HTTP status codes</li>
-                        <li>Auto-generated API docs using Swagger UI</li>
-                    </ul>
+                </div>
 
-                    <a href="#" class="btn btn-outline-primary btn-sm">View Code</a>
+                <!-- Column 2: Backend -->
+                <div class="col-md-4 mb-4">
+                    <h4>Backend</h4>
+                    <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                        <span
+                            class="badge bg-info-subtle text-info-emphasis border border-info-subtle fs-6 px-3 py-2 rounded-pill">C#
+                            / .NET</span>
+                        <span
+                            class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle fs-6 px-3 py-2 rounded-pill">Python</span>
+                        <span
+                            class="badge bg-success-subtle text-success-emphasis border border-success-subtle fs-6 px-3 py-2 rounded-pill">FastAPI</span>
+                        <span
+                            class="badge bg-secondary-subtle text-secondary-emphasis border border-secondary-subtle fs-6 px-3 py-2 rounded-pill">REST
+                            APIs</span>
+                    </div>
+                </div>
+
+                <!-- Column 3: Data & Tools -->
+                <div class="col-md-4 mb-4">
+                    <h4>Data & Tools</h4>
+                    <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                        <span
+                            class="badge bg-danger-subtle text-danger-emphasis border border-danger-subtle fs-6 px-3 py-2 rounded-pill">SQL</span>
+                        <span
+                            class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle fs-6 px-3 py-2 rounded-pill">PostgreSQL</span>
+                        <span
+                            class="badge bg-info-subtle text-info-emphasis border border-info-subtle fs-6 px-3 py-2 rounded-pill">Docker</span>
+                        <span
+                            class="badge bg-dark-subtle text-dark-emphasis border border-dark-subtle fs-6 px-3 py-2 rounded-pill">Git</span>
+                    </div>
+                </div>
+
             </div>
+
         </div>
     </section>
 
-    <section id = "contact" class = "py-5 bg-light">
-        <div class = "container">
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="mb-4">Projects</h2>
+            <div class="project-card card mb-4 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title"> RPG Quest API and Frontend</h5>
+
+                    <div class="mb-3 mt-3">
+                        <span
+                            class="badge bg-success-subtle text-success-emphasis border border-success-subtle">Vue.js</span>
+                        <span class="badge bg-info-subtle text-info-emphasis border border-info-subtle">FastAPI</span>
+                        <span class="badge bg-danger-subtle text-danger-emphasis border border-danger-subtle">JWT
+                            Auth</span>
+                        <span
+                            class="badge bg-warning-subtle text-warning-emphasis border border-warning-subtle">Pytest</span>
+                    </div>
+
+                    <p class="card-text">
+                        An RPG-themed web application that integrates a Vue.js frontend with a secure FastAPI backend.
+                        Players can manage their quests in a responsive UI powered by a robust backend.
+                    </p>
+                    <ul>
+                        <li>Secured endpoints using <strong>JWT token authentication</strong> and password hashing</li>
+                        <li>Ensured reliability with comprehensive automated testing via <strong>Pytest</strong></li>
+                        <li>Built an interactive, reactive UI using <strong>Vue.js</strong> communicating with a REST
+                            API</li>
+                        <li>Maintained clean data models and validation using <strong>Pydantic</strong></li>
+                    </ul>
+
+
+                    <!--<a href="https://github.com/annrp/FastAPI-task-API" target="_blank"
+                        class="btn btn-outline-primary btn-sm">View Code</a>-->
+                </div>
+            </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
             <h2 class="mb-4">Contact me</h2>
             <p>Feel free to reach out to me via email or connect with me on LinkedIn!</p>
             <ul class="list-unstyled">
